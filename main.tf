@@ -42,20 +42,20 @@ module "setup" {
 #   zone       = var.zone
 # }
 
-module "mysql_dumps_bucket" {
-  source     = "./services/mysql_dumps_bucket"
-  project_id = var.project_id
-  region     = var.region
-  zone       = var.zone
-}
+# module "mysql_dumps_bucket" {
+#   source     = "./services/mysql_dumps_bucket"
+#   project_id = var.project_id
+#   region     = var.region
+#   zone       = var.zone
+# }
 
 
-module "my_personal_bucket" {
-  source     = "./services/my_personal_bucket"
-  project_id = var.project_id
-  region     = var.region
-  zone       = var.zone
-}
+# module "my_personal_bucket" {
+#   source     = "./services/my_personal_bucket"
+#   project_id = var.project_id
+#   region     = var.region
+#   zone       = var.zone
+# }
 
 # module "services_db" {
 #   source                  = "./services/services_db"
@@ -116,7 +116,7 @@ output "service_account_key" {
 #   type        = string
 # }
 
-variable "gitlab_pat" {
-  description = "A GitLab personal access token with the 'api' scope access"
-  type        = string
-}
+# variable "gitlab_pat" {
+#   description = "A GitLab personal access token with the 'api' scope access"
+#   type        = string
+# }
