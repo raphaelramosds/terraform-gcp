@@ -26,6 +26,11 @@ module "setup" {
 }
 
 # Services
+module "google_drive_api" {
+  source     = "./services/google_drive_api"
+  project_id = var.project_id
+}
+
 # module "streamlit_app" {
 #   source                = "./services/streamlit_app"
 #   project_id            = var.project_id
